@@ -13,7 +13,7 @@
     "@tailwindcss/postcss": "^4.0.17",
     "axios": "^1.8.4",
     "lucide-react": "^0.485.0",
-    "postcss": "^8.5.3",
+    "postcss": "^8.5.25",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-hot-toast": "^2.5.2",
